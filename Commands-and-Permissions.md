@@ -19,3 +19,7 @@
   * View own or another player's stats
   * `solar.kitpvp.command.stats`
   * /stats [player]
+
+## Other Permissions
+
+* `solar.kitpvp.kit.<kit_name>.forceownership` - Permission to use a kit despite whether the player is considered to own it.
