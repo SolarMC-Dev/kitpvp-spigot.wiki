@@ -4,7 +4,7 @@
   * Allows administering kits
   * `solar.kitpvp.command.admin`
   * reload, createkit, deletekit
-  * /kitpvp-admin <reload|createkit|deletekit>
+  * > /kitpvp-admin <reload|createkit|deletekit>
 
 ### kitgui
   * Opens the kit selection GUI
@@ -14,17 +14,17 @@
 ### selectkit
   * Selects a kit if the player has the ability to use it
   * `solar.kitpvp.command.selectkit`
-  * /selectkit <kit>
+  * > /selectkit <kit>
 
 ### bounty
   * Place and view bounties
   * `solar.kitpvp.command.bounty`
-  * /bounty <add|view> <player>
+  * > /bounty <add|view> <player>
 
 ### stats
   * View own or another player's stats
   * `solar.kitpvp.command.stats`
-  * /stats [player]
+  * > /stats [player]
 
 ## Other Permissions
 
