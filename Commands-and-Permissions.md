@@ -14,3 +14,8 @@
   * Place and view bounties
   * `solar.kitpvp.command.bounty`
   * /bounty <add|view> <player>
+
+### stats
+  * View own or another player's stats
+  * `solar.kitpvp.command.stats`
+  * /stats [player]
